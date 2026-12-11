@@ -1,0 +1,13 @@
+EPI CONTROL HYDRO - PWA LOCAL PARA MOTOROLA G55
+
+PASO 1: Descomprimir este ZIP en el ordenador.
+PASO 2: Publicar index.html, sw.js, manifest.webmanifest, icon-192.png e icon-512.png en la MISMA carpeta de un alojamiento HTTPS (por ejemplo GitHub Pages o hosting aprobado).
+PASO 3: Abrir la URL https://.../index.html desde Chrome en el Motorola G55.
+PASO 4: Menu Chrome > Instalar aplicacion o Anadir a pantalla de inicio. Si solo crea acceso directo, revisar que los archivos se sirvan por HTTPS y el service worker cargue correctamente.
+PASO 5: Abrir EPI Hydro desde su icono. Crear almacen, crear articulo, registrar INBOUND y OUTBOUND.
+PASO 6: Activar modo avion y comprobar que la app se abre y conserva los datos. Exportar copia JSON en la seccion Copia.
+
+IMPORTANTE: el ZIP no es un enlace web publicado; no se puede instalar directamente desde el ZIP ni desde file://. La primera carga requiere HTTPS. Una vez cacheada, funciona sin Internet.
+Los datos se guardan en localStorage del navegador (no en servidor ni SQLite), y se pierden si se borran los datos del sitio/app. No utilizar datos personales reales ni gestionar stock critico hasta validar seguridad y respaldo.
+La camara intenta leer QR y codigos de barras con BarcodeDetector si Chrome lo soporta. OCR no incluido.
+El icono fue generado con Microsoft Copilot.
